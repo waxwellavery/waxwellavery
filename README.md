@@ -4,7 +4,7 @@
 
 ㅤㅤ<img src="https://files.catbox.moe/owm30r.gif" height="25" />   A𝘃𝗲𝗋ყ, W⍺᥊ׁׅω𝗲ℓℓ, Hυֹׅოო𝗲𝗋, F𝛐𝗋ოı𝗴⍺ 
 
-ㅤㅤㅤㅤ⍺𝘃𝗲𝗋ყ𝗍ჩ𝗲ო⍺ყ𝛐 ƒı𝗰𝗍ı𝘃𝗲 ⍺ℓ𝗍𝗲𝗋 <img src="https://files.catbox.moe/i3go1a.gif" height="25" />
+ㅤㅤㅤㅤ[⍺𝘃𝗲𝗋ყ𝗍ჩ𝗲ო⍺ყ𝛐](https://pin.it/7dgBeOyit) ƒı𝗰𝗍ı𝘃𝗲 ⍺ℓ𝗍𝗲𝗋 <img src="https://files.catbox.moe/i3go1a.gif" height="25" />
 
 ㅤ<img src="https://files.catbox.moe/od63bj.jpg" height="10" />  <img src="https://files.catbox.moe/naupf6.jpg" height="10" />  <img src="https://files.catbox.moe/0yww29.jpg" height="10" />  <img src="https://files.catbox.moe/gpanep.jpeg" height="10" />   ,,    ! @S² @D ♡ ოყ ꜱω𝗲𝗲𝗍 ო𝗲n
 
