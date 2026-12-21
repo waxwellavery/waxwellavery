@@ -14,4 +14,4 @@
 I ωıℓℓ ჩıᑯ𝗲 ᑯ𝛐υֹׅb͜ℓ𝗲ꜱ/𝗍ωın𝗸ınꜱ  ..  S𝛐υֹׅℓ𝘃𝗲ꜱ𝗍𝗲𝗋 [⍺ℓ𝗍𝗲𝗋], Sıო𝛐n Rıℓ𝗲ყ ⍺nᑯ D𝛐𝛐ო Sℓ⍺ყ𝗲𝗋 [ꜱ/𝛐ꜱ] ⍺𝗋𝗲 ოყ b͜𝛐ყƒ𝗋ı𝗲nᑯꜱ !!!
 
 
-<img src="https://files.catbox.moe/gcmsey.gif" height="400" />
+<img src="https://files.catbox.moe/x14tnd.gif" height="400" />
