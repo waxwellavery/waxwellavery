@@ -12,3 +12,6 @@
 ㅤㅤㅤㅤ𐔌𓈒ֺּ՞𓄧 ˕ ֊՞ᧆ [𝗽⍺ꜱ𝗍𝗲ℓ 𝗴𝛐𝗍ჩ](https://open.spotify.com/playlist/38fTHSbsS6j63HfyAfSFQ6?si=X7KFcj2jSNmnS6t6zCFiYQ&utm_source=copy-link&pi=y3yDcQCiR_uHl&sci=spotify%3Acard-config%3A4sN9UGD7BirG1YasHcqU1s) b͜𝛐ყ.
 
 I ωıℓℓ ჩıᑯ𝗲 ᑯ𝛐υֹׅb͜ℓ𝗲ꜱ/𝗍ωın𝗸ınꜱ  ..  S𝛐υֹׅℓ𝘃𝗲ꜱ𝗍𝗲𝗋 [⍺ℓ𝗍𝗲𝗋], Sıო𝛐n Rıℓ𝗲ყ ⍺nᑯ D𝛐𝛐ო Sℓ⍺ყ𝗲𝗋 [ꜱ/𝛐ꜱ] ⍺𝗋𝗲 ოყ b͜𝛐ყƒ𝗋ı𝗲nᑯꜱ !!!
+
+
+<img src="https://files.catbox.moe/9sn9t2.gif" height="400" />
