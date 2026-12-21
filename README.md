@@ -3,3 +3,5 @@
 
 
 ㅤㅤ<img src="https://files.catbox.moe/owm30r.gif" height="25" />   A𝘃𝗲𝗋ყ, W⍺᥊ׁׅω𝗲ℓℓ, Hυֹׅოო𝗲𝗋, F𝛐𝗋ოı𝗴⍺ 
+
+ㅤㅤㅤㅤ⍺𝘃𝗲𝗋ყ𝗍ჩ𝗲ო⍺ყ𝛐 ƒı𝗰𝗍ı𝘃𝗲 ⍺ℓ𝗍𝗲𝗋 <img src="https://files.catbox.moe/i3go1a.gif" height="25" />
