@@ -6,7 +6,9 @@
 
 ㅤㅤㅤㅤ⍺𝘃𝗲𝗋ყ𝗍ჩ𝗲ო⍺ყ𝛐 ƒı𝗰𝗍ı𝘃𝗲 ⍺ℓ𝗍𝗲𝗋 <img src="https://files.catbox.moe/i3go1a.gif" height="25" />
 
-<img src="https://files.catbox.moe/od63bj.jpg" height="10" />  <img src="https://files.catbox.moe/naupf6.jpg" height="10" />  <img src="https://files.catbox.moe/0yww29.jpg" height="10" />  <img src="https://files.catbox.moe/gpanep.jpeg" height="10" />   ,,    ! @S² @D ♡ ოყ ꜱω𝗲𝗲𝗍 ო𝗲n
+ㅤ<img src="https://files.catbox.moe/od63bj.jpg" height="10" />  <img src="https://files.catbox.moe/naupf6.jpg" height="10" />  <img src="https://files.catbox.moe/0yww29.jpg" height="10" />  <img src="https://files.catbox.moe/gpanep.jpeg" height="10" />   ,,    ! @S² @D ♡ ოყ ꜱω𝗲𝗲𝗍 ო𝗲n
 
 
-𐔌𓈒ֺּ՞𓄧 ˕ ֊՞ᧆ 𝗽⍺ꜱ𝗍𝗲ℓ 𝗴𝛐𝗍ჩ b͜𝛐ყ. I ωıℓℓ ჩıᑯ𝗲 ᑯ𝛐υֹׅb͜ℓ𝗲ꜱ/𝗍ωın𝗸ınꜱ  ..  S𝛐υֹׅℓ𝘃𝗲ꜱ𝗍𝗲𝗋 [⍺ℓ𝗍𝗲𝗋], Sıო𝛐n Rıℓ𝗲ყ ⍺nᑯ D𝛐𝛐ო Sℓ⍺ყ𝗲𝗋 [ꜱ/𝛐ꜱ] ⍺𝗋𝗲 ოყ b͜𝛐ყƒ𝗋ı𝗲nᑯꜱ !!!
+ㅤㅤㅤㅤ𐔌𓈒ֺּ՞𓄧 ˕ ֊՞ᧆ [𝗽⍺ꜱ𝗍𝗲ℓ 𝗴𝛐𝗍ჩ](https://open.spotify.com/playlist/38fTHSbsS6j63HfyAfSFQ6?si=X7KFcj2jSNmnS6t6zCFiYQ&utm_source=copy-link&pi=y3yDcQCiR_uHl&sci=spotify%3Acard-config%3A4sN9UGD7BirG1YasHcqU1s) b͜𝛐ყ.
+
+I ωıℓℓ ჩıᑯ𝗲 ᑯ𝛐υֹׅb͜ℓ𝗲ꜱ/𝗍ωın𝗸ınꜱ  ..  S𝛐υֹׅℓ𝘃𝗲ꜱ𝗍𝗲𝗋 [⍺ℓ𝗍𝗲𝗋], Sıო𝛐n Rıℓ𝗲ყ ⍺nᑯ D𝛐𝛐ო Sℓ⍺ყ𝗲𝗋 [ꜱ/𝛐ꜱ] ⍺𝗋𝗲 ოყ b͜𝛐ყƒ𝗋ı𝗲nᑯꜱ !!!
