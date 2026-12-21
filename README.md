@@ -2,4 +2,6 @@
 <img src="https://files.catbox.moe/6l8zai.png" height="400" />
 
 
-<img src="https://files.catbox.moe/h5o969.gif" height="25" />
+
+
+  <img src="https://files.catbox.moe/owm30r.gif" height="25" />   A𝘃𝗲𝗋ყ, W⍺᥊ׁׅω𝗲ℓℓ, Hυֹׅოო𝗲𝗋, F𝛐𝗋ოı𝗴⍺ †๋ ̥̈ ͜𓏼˚̣̣̣ 
