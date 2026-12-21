@@ -6,4 +6,4 @@
 
 ㅤㅤㅤㅤ⍺𝘃𝗲𝗋ყ𝗍ჩ𝗲ო⍺ყ𝛐 ƒı𝗰𝗍ı𝘃𝗲 ⍺ℓ𝗍𝗲𝗋 <img src="https://files.catbox.moe/i3go1a.gif" height="25" />
 
-<img src="https://files.catbox.moe/od63bj.jpg" height="25" /> <img src="https://files.catbox.moe/naupf6.jpg" height="25" /> <img src="https://files.catbox.moe/je2xw4.jpg" height="25" /> <img src="https://files.catbox.moe/0yww29.jpg" height="25" /> <img src="https://files.catbox.moe/laffkg.jpg" height="25" /> <img src="https://files.catbox.moe/gpanep.jpeg" height="25" />
+<img src="https://files.catbox.moe/od63bj.jpg" height="10" /> <img src="https://files.catbox.moe/naupf6.jpg" height="10" /> <img src="https://files.catbox.moe/je2xw4.jpg" height="10" /> <img src="https://files.catbox.moe/0yww29.jpg" height="10" /> <img src="https://files.catbox.moe/laffkg.jpg" height="10" /> <img src="https://files.catbox.moe/gpanep.jpeg" height="10" />
