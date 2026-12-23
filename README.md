@@ -19,12 +19,13 @@ I ωıℓℓ ჩıᑯ𝗲 ᑯ𝛐υֹׅb͜ℓ𝗲ꜱ/𝗍ωın𝗸ınꜱ  ..  S�
 
 
 W⍺᥊ׁׅω𝗲ℓℓ, ჩυֹׅოო𝗲𝗋5718, Z𝗲, M𝗋 Pυֹׅzׁׅ֬zׁׅ֬ℓ𝗲ꜱ  𝗍ωın𝗸ınꜱ ᑯnı. A𝘃𝗲𝗋ყ𝗍ჩ𝗲ო⍺ყ𝛐 ყυֹׅო𝗲ꜱ ᑯnıυֹׅıᑯ ⍺nᑯ A𝘃𝗲𝗋ყ ƒı𝗰𝗍ı𝛐n𝗸ınꜱ **ᑯnı**
+ㅤㅤㅤ
+ㅤㅤㅤ
+ㅤㅤㅤ
+ㅤㅤㅤ
+ㅤㅤㅤ
+ㅤㅤㅤ
+ㅤㅤㅤ
 
-
-
-
-
-
-
-<img src="https://files.catbox.moe/lcvzhw.png" height="400" />
+<img src="https://files.catbox.moe/lcvzhw.png" height="250" />
 WOW!! tysm for ur kind words!!
